@@ -1,0 +1,23 @@
+seed: 22
+max_history: 50
+admission:
+  embedding_dim: 64
+  protected_dim: 32
+  null_dim: 32
+  adapter_hidden: 128
+  dropout: 0.1
+  threshold: 0.1
+  gamma: 1.0
+  scale_max: 30.0
+backbone:
+  backbone: din
+  hidden_dim: 128
+  dropout: 0.1
+training:
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  batch_size: 512
+  epochs: 20
+  patience: 5
+  lambda_amp: 0.0001
+  lambda_deco: 0.001

@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "Please cite the TriSAGE paper if you use this software."
+type: software
+title: "TriSAGE: A Tri-subspace Semantic Admission Framework for Multimodal CTR Prediction"
+version: 0.1.0
+date-released: 2026-12-12
+authors:
+  - family-names: Chen
+    given-names: Ziyun
+  - family-names: Wang
+    given-names: Yuhan
+  - family-names: Xie
+    given-names: Qing
+  - family-names: Tang
+    given-names: Mengzi
+  - family-names: Yu
+    given-names: Huping
+  - family-names: Li
+    given-names: Honghao
+  - family-names: Zheng
+    given-names: Bolong
+preferred-citation:
+  type: conference-paper
+  title: "TriSAGE: A Tri-subspace Semantic Admission Framework for Multimodal CTR Prediction"
+  authors:
+    - family-names: Chen
+      given-names: Ziyun
+    - family-names: Wang
+      given-names: Yuhan
+    - family-names: Xie
+      given-names: Qing
+    - family-names: Tang
+      given-names: Mengzi
+    - family-names: Yu
+      given-names: Huping
+    - family-names: Li
+      given-names: Honghao
+    - family-names: Zheng
+      given-names: Bolong
+  year: 2026
+  collection-title: "Proceedings of the 34th ACM International Conference on Multimedia"
+  doi: "10.1145/3767308.3835908"

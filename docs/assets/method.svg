@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">TriSAGE method at a glance</title>
+<desc id="desc">Centered GEN covariance defines a shared editable basis. GEN and INT differences produce the residual. CLIP patch responses produce visual evidence. Spectral, semantic, and visual gates multiply before shrinkage and residual landing. Protected coordinates bypass editing.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#75877b"/></marker></defs>
+<rect width="1200" height="390" rx="14" fill="#fcfbf7"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<g fill="#7a867c" font-size="11" letter-spacing="1.8"><text x="28" y="32">01 / CONSTRUCT</text><text x="373" y="32">02 / GROUND</text><text x="729" y="32">03 / ADMIT &amp; LAND</text></g>
+<g fill="#f0f1e8" stroke="#cbd3c4"><rect x="28" y="59" width="282" height="89" rx="10"/><rect x="28" y="176" width="282" height="89" rx="10"/><rect x="373" y="59" width="282" height="89" rx="10"/><rect x="373" y="176" width="282" height="89" rx="10"/></g>
+<g fill="#263d36" font-size="17"><text x="48" y="90">GEN + INT</text><text x="48" y="207">Shared editable basis</text><text x="393" y="90">CLIP patch responses</text><text x="393" y="207">Direction-wise control</text></g>
+<g fill="#66756c" font-size="12"><text x="48" y="116">Complementary item descriptions</text><text x="48" y="233">Centered GEN covariance → S / M / N</text><text x="393" y="116">Mean · coverage · entropy · difference</text><text x="393" y="233">Spectral prior × semantic gate × visual gate</text></g>
+<g fill="none" stroke="#75877b" stroke-width="1.5" marker-end="url(#arrow)"><path d="M169 148V176"/><path d="M310 105H345V220H373"/><path d="M310 220H373"/><path d="M514 148V176"/><path d="M655 220H714V139H741"/></g>
+<rect x="741" y="59" width="431" height="206" rx="12" fill="#2c5e4d"/>
+<g fill="#fdf9ed"><text x="763" y="94" font-family="Georgia,serif" font-size="25">Admitted increment</text><text x="763" y="125" font-size="13">r = INT in M − GEN in M</text><text x="763" y="151" font-size="13">a = shrink(spectral × semantic × visual)</text><text x="763" y="177" font-size="13">Δ = residual adapter(a ⊙ r)</text></g>
+<path d="M763 196H1148" stroke="#739880"/>
+<text x="763" y="226" font-family="Arial,sans-serif" font-size="16" fill="#ead09a">Enhanced item = original item + Δ</text>
+<path d="M169 265V312H945V265" fill="none" stroke="#bda77d" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<rect x="320" y="296" width="460" height="31" fill="#fcfbf7"/>
+<text x="338" y="316" font-size="12" fill="#8b7756">Protected GEN coordinates bypass admission unchanged</text>
+<text x="28" y="366" font-size="12" fill="#778278">Image signals regulate the gate. Only the admitted text increment reaches the behavior slot.</text>
+</g></svg>

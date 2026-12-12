@@ -1,0 +1,56 @@
+{
+  "version": "0.1.0",
+  "date": "2026-12-12",
+  "environment": "TriSAGE",
+  "python": "3.10.19",
+  "dependencies_tested": {
+    "torch": "1.12.1+cu113",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.4.1.post1",
+    "PyYAML": "6.0.3"
+  },
+  "paper": {
+    "title": "TriSAGE: A Tri-subspace Semantic Admission Framework for Multimodal CTR Prediction",
+    "doi": "10.1145/3767308.3835908",
+    "source_pdf_sha256": "10f9280ad9808a169c740587f974f3619775131ef93d655c8d32235674fc56d6"
+  },
+  "checks": {
+    "unit_tests": {
+      "passed": 18,
+      "failed": 0
+    },
+    "din_synthetic_cpu_training": "passed",
+    "deepfm_synthetic_cpu_training": "passed",
+    "checkpoint_restoration": "passed for both backbones",
+    "independent_train_evaluate_cli_consistency": "passed",
+    "native_svg_render_review": "passed",
+    "source_syntax": "passed",
+    "documentation_local_links": "passed",
+    "offline_wheel_build": "passed"
+  },
+  "distribution": {
+    "dataset_records": 0,
+    "static_sample_files": 0,
+    "generated_item_texts": 0,
+    "feature_arrays": 0,
+    "checkpoints": 0,
+    "empirical_result_tables": 0,
+    "synthetic_inputs": "Generated procedurally at runtime; tests contain synthetic constants only."
+  },
+  "design_contracts": [
+    "Centered GEN covariance, shared centered projection and disjoint protected/editable/null coordinates.",
+    "Standardized protected coordinates bypass editing unchanged.",
+    "Signed GEN-to-INT patch-response differences in a nine-dimensional evidence descriptor.",
+    "Separate direction-wise semantic and visual sigmoid gates multiplied by fixed spectral scaling.",
+    "Nonnegative thresholded shrinkage and bias-free residual landing.",
+    "Missing images suppress semantic admission through an explicit validity mask.",
+    "Safety regularization applies to landed increments and behavior-side item representations.",
+    "Validation AUC selects checkpoints before held-out test evaluation."
+  ],
+  "not_executed": [
+    "Full-weight Llama-3.1, BGE-M3 and CLIP feature preparation",
+    "Real-dataset GPU training",
+    "Multi-seed paper-table reproduction",
+    "Hosted GitHub Actions"
+  ]
+}
