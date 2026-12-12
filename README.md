@@ -4,10 +4,6 @@
 
 ### TriSAGE: A Tri-subspace Semantic Admission Framework<br>for Multimodal CTR Prediction
 
-**Ziyun Chen · Yuhan Wang · Qing Xie · Mengzi Tang · Huping Yu · Honghao Li · Bolong Zheng**
-
-<sub>Wuhan University of Technology · Anhui University · Huazhong University of Science and Technology<br>Corresponding authors: Yuhan Wang and Qing Xie</sub>
-
 **ACM Multimedia 2026** &ensp; / &ensp; [Paper ↗](https://doi.org/10.1145/3767308.3835908) &ensp; / &ensp; [Method](#the-admission-principle) &ensp; / &ensp; [Quick Start](#quick-start) &ensp; / &ensp; [Data Interface](docs/data.md) &ensp; / &ensp; [Citation](#citation)
 
 </div>
@@ -131,16 +127,7 @@ obtained resources. [Local validation record](docs/validation.json)
 
 ## Citation
 
-```bibtex
-@inproceedings{chen2026trisage,
-  author    = {Ziyun Chen and Yuhan Wang and Qing Xie and Mengzi Tang
-               and Huping Yu and Honghao Li and Bolong Zheng},
-  title     = {{TriSAGE}: A Tri-subspace Semantic Admission Framework
-               for Multimodal CTR Prediction},
-  booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
-  year      = {2026},
-  doi       = {10.1145/3767308.3835908}
-}
-```
+Please cite the accompanying [paper](https://doi.org/10.1145/3767308.3835908).
+Full citation metadata is available in [CITATION.cff](CITATION.cff).
 
 <p align="center"><sub>TriSAGE · ACM Multimedia 2026 · Code: MIT License</sub></p>
